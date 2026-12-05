@@ -1,0 +1,6 @@
+# robots.txt — allow search engines to index the public landing page.
+# Replace https://example.com/ with your real address (see README → SEO).
+User-agent: *
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml

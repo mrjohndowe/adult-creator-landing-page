@@ -1,0 +1,78 @@
+/* ==========================================================================
+   themes.css — fonts + colour variables for DARK (default) and LIGHT themes
+   --------------------------------------------------------------------------
+   The two accent colours (--accent, --accent-2) are set from config.js.
+   Everything else can be tweaked here. All colours are CSS variables, so a
+   change here updates every section of the site.
+   ========================================================================== */
+
+/* ---------- Self-hosted fonts (SIL Open Font License) ---------- */
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/cormorant-garamond-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/cormorant-garamond-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Cormorant Garamond"; font-style: italic; font-weight: 500; font-display: swap; src: url("../fonts/cormorant-garamond-latin-500-italic.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 400; font-display: swap; src: url("../fonts/manrope-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 500; font-display: swap; src: url("../fonts/manrope-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 600; font-display: swap; src: url("../fonts/manrope-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Manrope"; font-style: normal; font-weight: 700; font-display: swap; src: url("../fonts/manrope-latin-700-normal.woff2") format("woff2"); }
+
+/* ---------- Shared tokens ---------- */
+:root {
+  --accent: #e3a587;            /* overridden by config.js → theme.accent  */
+  --accent-2: #c2456b;          /* overridden by config.js → theme.accent2 */
+
+  --font-display: "Cormorant Garamond", "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-body: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --radius-sm: 10px;
+  --radius: 18px;
+  --radius-lg: 28px;
+  --container: 1180px;
+  --header-h: 68px;
+  --ease: cubic-bezier(.22, .8, .24, 1);
+  --dur: .35s;
+}
+
+/* ---------- DARK THEME (default) ---------- */
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #0c0809;
+  --bg-alt: #120c0e;
+  --surface: #171012;
+  --surface-2: #1f1619;
+  --surface-glass: rgba(23, 16, 18, .72);
+  --border: rgba(255, 228, 220, .09);
+  --border-strong: rgba(255, 228, 220, .18);
+  --text: #f6ece8;
+  --text-muted: #c8b5b0;
+  --text-soft: #9a8681;
+  --accent-ink: var(--accent);                 /* accent used for TEXT */
+  --on-accent: #1a0e10;                        /* text on accent buttons */
+  --shadow: 0 20px 50px -20px rgba(0, 0, 0, .7);
+  --shadow-lg: 0 40px 90px -30px rgba(0, 0, 0, .85);
+  --hero-overlay: linear-gradient(180deg, rgba(12, 8, 9, .55) 0%, rgba(12, 8, 9, .72) 55%, var(--bg) 100%);
+  --glow: color-mix(in srgb, var(--accent-2) 35%, transparent);
+  --gate-overlay: rgba(8, 5, 6, .82);
+}
+
+/* ---------- LIGHT THEME ---------- */
+[data-theme="light"] {
+  color-scheme: light;
+  --bg: #fbf6f3;
+  --bg-alt: #f4ebe6;
+  --surface: #ffffff;
+  --surface-2: #f7efea;
+  --surface-glass: rgba(255, 252, 250, .8);
+  --border: rgba(60, 25, 30, .1);
+  --border-strong: rgba(60, 25, 30, .2);
+  --text: #23151a;
+  --text-muted: #5c4a4e;
+  --text-soft: #7a6569;
+  --accent-ink: color-mix(in srgb, var(--accent-2) 80%, #000);
+  --on-accent: #1a0e10;
+  --shadow: 0 20px 45px -24px rgba(70, 30, 35, .35);
+  --shadow-lg: 0 40px 80px -34px rgba(70, 30, 35, .45);
+  --hero-overlay: linear-gradient(180deg, rgba(251, 246, 243, .62) 0%, rgba(251, 246, 243, .8) 55%, var(--bg) 100%);
+  --glow: color-mix(in srgb, var(--accent-2) 20%, transparent);
+  --gate-overlay: rgba(40, 20, 24, .7);
+}

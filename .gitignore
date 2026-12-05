@@ -1,0 +1,7 @@
+# Keep private / paid media OUT of this public repository.
+private/
+paid/
+*.psd
+*.raw
+.DS_Store
+Thumbs.db
