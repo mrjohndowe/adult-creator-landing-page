@@ -50,6 +50,7 @@ for (const f of css) {
 
 // 3. Verify (case-sensitive, even on Windows/macOS)
 function existsExact(p) {
+  p = p.split(/[?#]/, 1)[0];
   let dir = ".";
   for (const part of p.split("/")) {
     if (!fs.existsSync(dir) || !fs.readdirSync(dir).includes(part)) return false;

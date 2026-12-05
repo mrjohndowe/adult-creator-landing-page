@@ -38,7 +38,7 @@ window.SITE_CONFIG = {
     url: "https://mrjohndowe.com/question/_site/",
     language: "en",
     // Image used when your link is shared on social media (1200×630 recommended).
-    shareImage: "assets/images/social/og-image.jpg",
+    shareImage: "assets/images/promotional/avatar.png",
   },
 
   /* ------------------------------------------------------------------------
@@ -63,7 +63,7 @@ window.SITE_CONFIG = {
     portrait: "assets/images/promotional/avatar.png",
     portraitAlt: "Scarlette Brohansen smiling in a black satin high-neck dress, warm rim lighting",
     // Hero background image. Set to "" for a plain gradient background.
-    heroBackground: "assets/images/backgrounds/hero.jpg",
+    heroBackground: "",
     // OPTIONAL hero background video (muted, looping). Example:
     //   "assets/videos/previews/hero-loop.mp4"
     // Leave "" to use the image above. Keep videos small (under ~5 MB).
@@ -150,12 +150,8 @@ window.SITE_CONFIG = {
     // Label shown on each tile to mark it as free promotional media.
     previewBadge: "Free preview",
     items: [
-      { type: "image", src: "assets/images/gallery/studio-blazer.jpg",     thumb: "assets/images/gallery/thumbs/studio-blazer.jpg",     width: 608,  height: 1080, category: "Photoshoots",  alt: "Woman in an oversized cream blazer and gold jewellery seated on a velvet chair", caption: "Cream & gold — editorial studio set" },
-      { type: "image", src: "assets/images/gallery/behind-the-scenes.jpg", thumb: "assets/images/gallery/thumbs/behind-the-scenes.jpg", width: 1080, height: 720,  category: "Behind the Scenes", alt: "Photo studio with camera, softbox lights and a make-up table with mirror lights", caption: "Getting ready — a peek behind the camera" },
-      { type: "image", src: "assets/images/gallery/city-golden-hour.jpg",  thumb: "assets/images/gallery/thumbs/city-golden-hour.jpg",  width: 608,  height: 1080, category: "Lifestyle",   alt: "Woman in a black turtleneck and sunglasses holding coffee on a city street at golden hour", caption: "Golden hour coffee run" },
-      { type: "image", src: "assets/images/gallery/neon-silhouette.jpg",   thumb: "assets/images/gallery/thumbs/neon-silhouette.jpg",   width: 720,  height: 1080, category: "Photoshoots",  alt: "Silhouette of a woman in a long evening gown in front of a window with neon city lights", caption: "Neon nights — silhouette series" },
-      { type: "image", src: "assets/images/gallery/beach-sunset.jpg",      thumb: "assets/images/gallery/thumbs/beach-sunset.jpg",      width: 608,  height: 1080, category: "Lifestyle",   alt: "Woman in a white linen sundress and straw hat walking along a beach at sunset", caption: "Travel diary — sunset walk" },
-      { type: "image", src: "assets/images/gallery/velvet-glamour.jpg",    thumb: "assets/images/gallery/thumbs/velvet-glamour.jpg",    width: 608,  height: 1080, category: "Photoshoots",  alt: "Woman in a sparkling burgundy sequin dress posing against a dark velvet curtain", caption: "Velvet glamour — vintage Hollywood set" },
+      { type: "image", src: "assets/images/profile/avatar.png", width: 1536, height: 1024, category: "Photoshoots", alt: "Portrait of Scarlette in dark clothing in warm, low lighting", caption: "Warm evening portrait" },
+      { type: "image", src: "assets/images/promotional/avatar.png", width: 1254, height: 1254, category: "Photoshoots", alt: "Promotional portrait of Scarlette against pink neon lighting", caption: "Neon portrait" },
 
       // VIDEO EXAMPLE — copy your .mp4 into assets/videos/previews/ then
       // remove the two slashes at the start of the next line:

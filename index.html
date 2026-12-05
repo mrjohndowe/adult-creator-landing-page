@@ -12,7 +12,7 @@
        ================================================================ -->
   <title>Scarlette Brohansen — Official Site</title>
   <meta name="description" content="The official home of Scarlette Brohansen. Free previews, verified links to every official platform, socials and business contact. 18+ only.">
-  <link rel="canonical" href="assets/images/profile/avatar.png">
+  <link rel="canonical" href="https://mrjohndowe.com/question/_site/">
   <meta name="rating" content="adult">
   <meta name="rating" content="RTA-5042-1996-1400-1577-RTA">
   <meta name="robots" content="index, follow, max-image-preview:standard">
@@ -25,7 +25,7 @@
   <meta property="og:title" content="Scarlette Brohansen — Official Site">
   <meta property="og:description" content="Free previews, verified platform links, socials and business contact for Scarlette Brohansen. 18+ only.">
   <meta property="og:url" content="https://mrjohndowe.com/question/_site/">
-  <meta property="og:image" content="assets/images/profile/avatar.png">
+  <meta property="og:image" content="assets/images/promotional/avatar.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Scarlette Brohansen official website">
@@ -33,12 +33,10 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Scarlette Brohansen — Official Site">
   <meta name="twitter:description" content="Free previews, verified platform links, socials and business contact for Scarlette Brohansen. 18+ only.">
-  <meta name="twitter:image" content="assets/images/profile/avatar.png">
+  <meta name="twitter:image" content="assets/images/promotional/avatar.png">
 
   <!-- Favicons (relative paths = works in sub-folders) -->
   <link rel="icon" href="assets/images/icons/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="assets/images/icons/favicon-32.png" sizes="32x32" type="image/png">
-  <link rel="apple-touch-icon" href="assets/images/icons/apple-touch-icon.png">
   <link rel="manifest" href="site.webmanifest">
 
   <!-- Structured data (updated automatically from config.js at runtime) -->
@@ -52,20 +50,17 @@
   }
   </script>
 
-  <!-- Fonts are self-hosted (no external requests) -->
-  <link rel="preload" href="assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="assets/fonts/manrope-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/themes.css?v=<?= getVersionNumber() ?>" defer>
-  <link rel="stylesheet" href="assets/css/style.css?v=<?= getVersionNumber() ?>" defer>
+  <link rel="stylesheet" href="assets/css/themes.css?v=1" defer>
+  <link rel="stylesheet" href="assets/css/style.css?v=1" defer>
 
   <!-- Configuration loads first so the theme & age gate apply before paint -->
-  <script src="assets/js/config.js?v=<?= getVersionNumber() ?>" defer></script>
-  <script src="assets/js/darkmode.js?v=<?= getVersionNumber() ?>" defer></script>
-  <script src="assets/js/icons.js?v=<?= getVersionNumber() ?>" defer></script>
-  <script src="assets/js/utils.js?v=<?= getVersionNumber() ?>" defer></script>
-  <script src="assets/js/age-verification.js?v=<?= getVersionNumber() ?>" defer></script>
-  <script src="assets/js/gallery.js?v=<?= getVersionNumber() ?>" defer></script>
-  <script src="assets/js/main.js?v=<?= getVersionNumber() ?>" defer></script>
+  <script src="assets/js/config.js?v=1" defer></script>
+  <script src="assets/js/darkmode.js?v=1" defer></script>
+  <script src="assets/js/icons.js?v=1" defer></script>
+  <script src="assets/js/utils.js?v=1" defer></script>
+  <script src="assets/js/age-verification.js?v=1" defer></script>
+  <script src="assets/js/gallery.js?v=1" defer></script>
+  <script src="assets/js/main.js?v=1" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -291,28 +286,3 @@
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 </body>
 </html>
-
-<?php
-function getVersionNumber()
-{
-    $v1 = rand(1, 99);
-    $v2 = rand(1, 99);
-    $v3 = rand(1, 99);
-    $versionNumber = $v1 . '.' . $v2 . '.' . $v3;
-
-    return $versionNumber;
-}
-function console_log($data)
-{
-
-    $display = '<script>';
-    $display .= 'console.log(' . json_encode($data) . ');';
-    $display .= '</script>';
-    echo $display;
-}
-$versionNumber = getVersionNumber();
-file_put_contents('storage/logs/oldVersion.log', 'Version Number: ' . date('m/d/Y H:i:s') . ' ' . $versionNumber . PHP_EOL, FILE_APPEND);
-console_log('Version Number: v' . $versionNumber);
-// console_log('Old Version Number: v' . $oldVersion);
-
-?>

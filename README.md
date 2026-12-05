@@ -35,7 +35,7 @@ It is a **100% static website** (plain HTML, CSS and JavaScript). There is **no 
 | **Tech stack** | HTML5, CSS3 (custom properties), vanilla JavaScript (ES5-compatible, no frameworks, no libraries). |
 | **Hosting** | Any static host. Built for and tested against **GitHub Pages** (user sites *and* project sites). Also works on Netlify, Cloudflare Pages, Vercel static, or any web server. |
 | **Build process** | None. What you upload is what is served. |
-| **Dependencies** | None at runtime. Fonts and icons are bundled inside the package; no CDN calls. |
+| **Dependencies** | None at runtime. Icons are bundled; system font stacks are used without CDN calls. |
 
 ---
 
@@ -43,7 +43,7 @@ It is a **100% static website** (plain HTML, CSS and JavaScript). There is **no 
 
 **Design & UX**
 - Premium dark theme (default) + optional light theme, remembered per visitor
-- Elegant serif/sans pairing (Cormorant Garamond + Manrope), self-hosted
+- Elegant serif/sans pairing using available system fonts
 - Configurable accent colours (rose-gold + wine by default)
 - Subtle animations (reveal-on-scroll, hover lifts, slow hero zoom), all switched off automatically for visitors who prefer reduced motion
 - Mobile-first layout; tested breakpoints for phones, tablets, laptops and desktops; no horizontal scrolling
@@ -93,7 +93,7 @@ adult-creator-landing-page/
 │
 ├── assets/
 │   ├── css/
-│   │   ├── themes.css          ← fonts + dark/light colour variables
+│   │   ├── themes.css          ← system font stacks + dark/light colour variables
 │   │   └── style.css           ← layout & components
 │   ├── js/
 │   │   ├── config.js           ← ★ EDIT THIS: all your content & settings
@@ -102,7 +102,6 @@ adult-creator-landing-page/
 │   │   ├── age-verification.js ← 18+ overlay
 │   │   ├── gallery.js          ← gallery, filters, lightbox
 │   │   └── main.js             ← renders sections, theme, navigation
-│   ├── fonts/                  ← self-hosted .woff2 fonts
 │   ├── images/
 │   │   ├── profile/            ← avatar.jpg (square), portrait.jpg (tall)
 │   │   ├── gallery/            ← full-size preview images
@@ -453,7 +452,7 @@ Search engines and social networks read the HTML *before* JavaScript runs, so se
 - GitHub Pages limits: 1 GB published site size, 100 GB/month soft bandwidth, 100 MB per file.
 
 **External dependencies**
-- **Required:** none. All fonts, icons and scripts are bundled.
+- **Required:** none. Icons and scripts are bundled; fonts use system fallbacks.
 - **Hosting:** GitHub Pages (free) or any static host.
 - **GitHub Actions** (free for public repositories) uses the official `actions/checkout`, `actions/configure-pages`, `actions/upload-pages-artifact` and `actions/deploy-pages`.
 - **Optional:** a custom domain (paid, at any registrar), and a third-party form provider if you want a contact form.
@@ -483,6 +482,5 @@ These checks were actually run on this exact package before release:
 ## 14. Credits & license
 
 - Code: MIT License (see `LICENSE`).
-- Fonts: Cormorant Garamond and Manrope, SIL Open Font License 1.1.
 - Icons: Lucide (ISC) and Simple Icons (CC0). Brand names and logos are trademarks of their respective owners; their use here doesn't imply endorsement.
 - Placeholder photos: AI-generated, for demonstration only. Replace them with your own.

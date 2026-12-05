@@ -24,7 +24,6 @@ SOFTWARE.
 THE MIT LICENSE ABOVE COVERS THE CODE ONLY (HTML, CSS, JavaScript, docs).
 
 Third-party components bundled in this package:
-  • Cormorant Garamond & Manrope fonts (assets/fonts) — SIL Open Font License 1.1
   • Lucide icons (in assets/js/icons.js) — ISC License, © Lucide Contributors
   • Simple Icons brand glyphs (in assets/js/icons.js) — CC0 1.0. Brand names
     and logos remain trademarks of their respective owners.
